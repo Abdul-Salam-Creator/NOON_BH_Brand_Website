@@ -1,0 +1,14 @@
+{
+  "name": "noon-bh-deployment",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "workspaces": [
+    "backend"
+  ],
+  "scripts": {
+    "start": "node backend/server.js"
+  }
+}
