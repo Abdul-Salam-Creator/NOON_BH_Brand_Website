@@ -1,0 +1,31 @@
+127.0.0.1 - - [13/Dec/2026 20:00:34] "GET /product.html?id=azure-embroidered-jalabiya HTTP/1.1" 200 -
+127.0.0.1 - - [13/Dec/2026 20:03:58] "GET /product.html?id=azure-embroidered-jalabiya HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:58] "GET /css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:58] "GET /css/responsive.css HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:58] "GET /js/api.js HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:58] "GET /js/products.js?v=product-detail-description-20261212 HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:58] "GET /js/cart.js HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:58] "GET /js/main.js?v=product-detail-description-20261212 HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:59] code 404, message File not found
+127.0.0.1 - - [13/Dec/2026 20:03:59] "GET /api/auth/profile HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2026 20:03:59] code 404, message File not found
+127.0.0.1 - - [13/Dec/2026 20:03:59] "GET /api/products?limit=100 HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2026 20:03:59] "GET /assets/noon-bh-logo.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:59] "GET /assets/reel-01-clean.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:59] "GET /assets/reel-02-clean.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:59] "GET /assets/reel-03-clean.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:59] "GET /assets/reel-04-clean.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:03:59] "GET /assets/reel-05-clean.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:04:32] "GET /index.html HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:04:33] "GET /css/style.css?v=reference-20261212 HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:04:33] "GET /css/responsive.css?v=reference-20261212 HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:04:33] "GET /js/api.js?v=premium-20261212 HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:04:33] "GET /assets/amira-occasion-kaftan.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:04:33] "GET /assets/reel-07-clean.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:04:33] "GET /assets/10-royal-blue-dress.jpg?v=2 HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:04:33] code 404, message File not found
+127.0.0.1 - - [13/Dec/2026 20:04:33] "GET /js/products.js?v=product-card-description-heading-20261212 HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:04:33] "GET /api/auth/profile HTTP/1.1" 404 -
+127.0.0.1 - - [13/Dec/2026 20:04:33] "GET /js/main.js?v=product-card-description-heading-20261212 HTTP/1.1" 304 -
+127.0.0.1 - - [13/Dec/2026 20:04:33] code 404, message File not found
+127.0.0.1 - - [13/Dec/2026 20:04:33] "GET /api/products?limit=100 HTTP/1.1" 404 -

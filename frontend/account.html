@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8f5ef">
+  <meta name="description" content="Sign in to your NOON_BH account and review your orders."><title>Your Account — NOON_BH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div data-header></div>
+  <main class="account-page section-wrap">
+    <p class="eyebrow">A more personal NOON_BH</p><h1>Your account</h1>
+    <section class="account-panel" data-sign-in-panel>
+      <p class="eyebrow">Welcome back</p><h2 data-auth-heading>Sign in</h2>
+      <form class="account-form" data-auth-form>
+        <label for="account-name" data-register-only hidden>Your name</label><input id="account-name" name="name" autocomplete="name" minlength="2" maxlength="100" data-register-only hidden>
+        <label for="account-email">Email address</label><input id="account-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+        <label for="account-password">Password</label><input id="account-password" name="password" type="password" autocomplete="current-password" minlength="10" maxlength="128" required>
+        <p class="form-note" data-password-note hidden>Use at least 10 characters, including uppercase, lowercase, a number, and a symbol.</p>
+        <button class="button button--dark" type="submit" data-auth-submit>Sign in</button>
+      </form>
+      <p class="account-status" data-account-status role="status" aria-live="polite"></p>
+      <p class="account-switch"><span data-auth-switch-copy>New to NOON_BH?</span> <button type="button" class="text-link" data-auth-switch>Create an account</button></p>
+    </section>
+    <section class="account-dashboard" data-account-dashboard hidden>
+      <div class="account-welcome"><div><p class="eyebrow">Your NOON_BH</p><h2>Hello, <span data-account-name></span>.</h2><p data-account-email></p></div><button type="button" class="button button--outline" data-logout>Sign out</button></div>
+      <div class="orders-panel"><div class="section-heading"><div><p class="eyebrow">A record of lovely things</p><h2>Your orders</h2></div></div><div data-order-history><p>Loading your orders…</p></div></div>
+      <p class="account-status" data-account-status role="status" aria-live="polite"></p>
+      <a class="button button--dark" href="shop.html">Continue shopping ↗</a>
+    </section>
+  </main>
+  <div data-footer></div>
+  <script src="js/api.js"></script><script src="js/products.js?v=clean-dress-photos-20261212"></script><script src="js/cart.js"></script>  <script src="js/main.js?v=20261207"></script><script src="js/account.js"></script>
+</body>
+</html>

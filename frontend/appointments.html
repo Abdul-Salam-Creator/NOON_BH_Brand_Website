@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f8f5ef"><meta name="description" content="Book a personal styling or collection appointment with NOON_BH."><title>Book an appointment — NOON_BH</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body><div data-header></div><main>
+  <section class="page-hero page-hero--contact"><p class="eyebrow eyebrow--light">A little time, just for you</p><h1>Book a visit.</h1><p>Choose a time for styling, a collection viewing, or a custom order consultation.</p></section>
+  <section class="section-wrap contact-layout appointment-layout">
+    <div class="contact-details"><p class="eyebrow">Your NOON_BH moment</p><h2>Find your<br><em>perfect piece.</em></h2><p>Appointments are one hour and take place in Bahrain. Submit a request and our team will contact you to confirm the details.</p><div class="contact-item"><span>Questions?</span><a href="https://wa.me/97333768873" target="_blank" rel="noopener noreferrer">WhatsApp us ↗</a></div><p class="form-note">Available times are shown in Bahrain local time.</p></div>
+    <form class="contact-form" data-appointment-form><p class="eyebrow">Request an appointment</p>
+      <label for="appointment-name">Your name</label><input id="appointment-name" name="name" autocomplete="name" minlength="2" maxlength="100" required>
+      <label for="appointment-email">Email address</label><input id="appointment-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+      <label for="appointment-phone">Phone / WhatsApp</label><input id="appointment-phone" name="phone" type="tel" autocomplete="tel" minlength="6" maxlength="30" required>
+      <label for="appointment-service">What can we help with?</label><select id="appointment-service" name="service" required><option value="">Choose a visit type</option><option>Personal styling</option><option>Collection viewing</option><option>Custom order consultation</option></select>
+      <label for="appointment-date">Date</label><input id="appointment-date" name="date" type="date" required>
+      <label for="appointment-time">Available time</label><select id="appointment-time" name="time" required disabled><option value="">Choose a date first</option></select>
+      <label for="appointment-notes">Anything you would like us to know? <span>(optional)</span></label><textarea id="appointment-notes" name="notes" rows="3" maxlength="1000"></textarea>
+      <div class="contact-trap" aria-hidden="true"><label for="appointment-website">Leave this field empty</label><input id="appointment-website" name="website" tabindex="-1" autocomplete="off"></div>
+      <button class="button button--dark" type="submit">Request this time ↗</button><p class="form-note" data-appointment-status role="status" aria-live="polite">Pick a date to see available one-hour appointments.</p>
+    </form>
+  </section>
+</main><div data-footer></div><script src="js/api.js"></script><script src="js/cart.js"></script><script src="js/main.js?v=20261207"></script><script src="js/appointments.js"></script></body>
+</html>
